@@ -1,6 +1,6 @@
 # YourDailyBrief
 
-Engineer and builder. I use [Grok](https://grok.com) and Grok Bot to design, write, and ship tools I actually run.
+The day's biggest news in tech, politics and more, in 60 seconds. I build the tools behind it with [Grok](https://grok.com) and Grok Bot.
 
 ## Projects
 
@@ -9,4 +9,5 @@ Engineer and builder. I use [Grok](https://grok.com) and Grok Bot to design, wri
 
 ## Online
 
+- Newsletter: [yourdailybrief2.substack.com](https://yourdailybrief2.substack.com)
 - X: [@YourDailyBrief2](https://x.com/YourDailyBrief2)
