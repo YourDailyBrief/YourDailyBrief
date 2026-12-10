@@ -10,4 +10,7 @@ The day's biggest news in tech, politics and more, in 60 seconds. I build the to
 ## Online
 
 - Newsletter: [yourdailybrief2.substack.com](https://yourdailybrief2.substack.com)
+- YouTube: [@YourDailyBrief](https://www.youtube.com/@YourDailyBrief)
+- TikTok: [@yourdailybrief2](https://www.tiktok.com/@yourdailybrief2)
+- Rumble: [YourDailyBrief](https://rumble.com/user/YourDailyBrief)
 - X: [@YourDailyBrief2](https://x.com/YourDailyBrief2)
